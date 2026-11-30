@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-11-30T14:03:21+09:00",
+  "instagram": {
+    "account": "@ramune__adhd",
+    "available": true,
+    "followers": 9,
+    "views_7d": 714,
+    "accounts_reached": 621,
+    "interactions": 8,
+    "profile_visits": 17,
+    "latest_post": {
+      "title": "もしも眠らなくてよくなったら？",
+      "likes": 0,
+      "comments": 0,
+      "views": null
+    }
+  },
+  "threads": {
+    "account": "@ramune__study",
+    "available": true,
+    "followers": 5,
+    "latest_post": {
+      "title": "もしも自分の声が聞こえなくなったら？",
+      "views": 8,
+      "likes": 1,
+      "replies": 0
+    }
+  },
+  "sns_source_updated_at": "2026-11-30 13:52 JST",
+  "suno": {
+    "available": true,
+    "plan": "Pro Plan",
+    "credits_remaining": 2190,
+    "credits_limit": 2500,
+    "download_credits_remaining": 0,
+    "renews_on": "2026-12-15"
+  },
+  "Muse": {
+    "available": true,
+    "usage_percent": 100,
+    "reset_text": "Dec 4 at 12:59 PM JST",
+    "additional_tokens_used_percent": 30,
+    "additional_tokens_left": "14B tokens"
+  }
+}
