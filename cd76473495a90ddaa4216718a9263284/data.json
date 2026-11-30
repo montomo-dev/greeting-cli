@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T14:06:49+09:00",
+  "generated_at": "2026-11-30T16:51:57+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
     "followers": 9,
-    "views_7d": 714,
+    "views_7d": 716,
     "accounts_reached": 621,
     "interactions": 8,
-    "profile_visits": 17,
+    "profile_visits": 18,
     "latest_post": {
       "title": "もしも眠らなくてよくなったら？",
       "likes": 0,
@@ -26,11 +26,11 @@
       "replies": 0
     }
   },
-  "sns_source_updated_at": "2026-11-30 13:52 JST",
+  "sns_source_updated_at": "2026-11-30 15:52 JST",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
-    "credits_remaining": 2190,
+    "credits_remaining": 2180,
     "credits_limit": 2500,
     "download_credits_remaining": 0,
     "renews_on": "2026-12-15"
