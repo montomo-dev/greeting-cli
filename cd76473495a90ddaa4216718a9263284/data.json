@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:51:55+09:00",
+  "generated_at": "2026-12-01T12:51:55+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -26,7 +26,7 @@
       "replies": 5
     }
   },
-  "sns_source_updated_at": "2026-12-01 10:53 JST",
+  "sns_source_updated_at": "2026-12-01 11:53 JST",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -39,7 +39,7 @@
     "available": true,
     "usage_percent": 100,
     "reset_text": "Dec 4 at 12:59 PM JST",
-    "additional_tokens_used_percent": 31,
+    "additional_tokens_used_percent": 32,
     "additional_tokens_left": "14B tokens"
   }
 }
