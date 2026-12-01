@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:51:54+09:00",
+  "generated_at": "2026-12-01T17:51:53+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -7,7 +7,7 @@
     "views_7d": 721,
     "accounts_reached": 625,
     "interactions": 8,
-    "profile_visits": 10,
+    "profile_visits": 9,
     "latest_post": {
       "title": "もしも月が消えたら？",
       "likes": 0,
@@ -26,7 +26,7 @@
       "replies": 5
     }
   },
-  "sns_source_updated_at": "2026-12-01 15:52 JST",
+  "sns_source_updated_at": "2026-12-01 16:52 JST",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -41,5 +41,34 @@
     "reset_text": "Dec 4 at 12:59 PM JST",
     "additional_tokens_used_percent": 32,
     "additional_tokens_left": "14B tokens"
+  },
+  "codex": {
+    "available": true,
+    "plan_type": "plus",
+    "primary_used_percent": 52,
+    "primary_reset_text": "12/1 18:28",
+    "secondary_used_percent": 13,
+    "secondary_reset_text": "12/7 13:03",
+    "credits_balance": "0",
+    "reset_credits_available": 3
+  },
+  "claude_code": {
+    "available": true,
+    "plan_type": "pro",
+    "five_hour_used_percent": 3.0,
+    "five_hour_reset_text": "12/1 19:00",
+    "seven_day_used_percent": 25.0,
+    "seven_day_reset_text": "12/6 12:00",
+    "code_percent_of_limit": 17,
+    "extra_usage_enabled": false
+  },
+  "opencode_go": {
+    "available": true,
+    "rolling_used_percent": 0,
+    "rolling_reset_text": "12/1 22:52",
+    "weekly_used_percent": 1,
+    "weekly_reset_text": "12/7 09:00",
+    "monthly_used_percent": 78,
+    "monthly_reset_text": "12/8 21:35"
   }
 }
