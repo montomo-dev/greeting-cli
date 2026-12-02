@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:51:53+09:00",
+  "generated_at": "2026-12-03T08:51:54+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -26,7 +26,7 @@
       "replies": 0
     }
   },
-  "sns_source_updated_at": "2026-12-03 06:52 JST",
+  "sns_source_updated_at": "2026-12-03 07:52 JST",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -65,7 +65,7 @@
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/3 12:52",
+    "rolling_reset_text": "12/3 13:52",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/7 09:00",
     "monthly_used_percent": 0,
