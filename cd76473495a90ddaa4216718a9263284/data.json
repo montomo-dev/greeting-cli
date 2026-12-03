@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:51:55+09:00",
+  "generated_at": "2026-12-03T15:31:13+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -26,10 +26,11 @@
       "replies": 0
     }
   },
-  "sns_source_updated_at": "2026-12-03 13:52 JST",
+  "sns_source_updated_at": "2026-12-03 14:52 JST",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
+    "credits_used": 320,
     "credits_remaining": 2180,
     "credits_limit": 2500,
     "download_credits_remaining": 0,
@@ -46,7 +47,7 @@
     "available": true,
     "plan_type": "plus",
     "primary_used_percent": 0,
-    "primary_reset_text": "12/3 19:52",
+    "primary_reset_text": "12/3 20:31",
     "secondary_used_percent": 3,
     "secondary_reset_text": "12/9 13:46",
     "credits_balance": "0",
@@ -65,7 +66,7 @@
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/3 19:52",
+    "rolling_reset_text": "12/3 20:31",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/7 09:00",
     "monthly_used_percent": 0,
