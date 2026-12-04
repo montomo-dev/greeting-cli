@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:51:53+09:00",
+  "generated_at": "2026-12-04T19:51:58+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -7,7 +7,7 @@
     "views_7d": 251,
     "accounts_reached": 227,
     "interactions": 0,
-    "profile_visits": 5,
+    "profile_visits": 6,
     "latest_post": {
       "title": "カスピ海ヨーグルトの海でぷかぷか",
       "likes": 0,
@@ -26,7 +26,7 @@
       "replies": 4
     }
   },
-  "sns_source_updated_at": "2026-12-04 17:52 JST",
+  "sns_source_updated_at": "2026-12-04 18:52 JST",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -38,35 +38,35 @@
   },
   "Muse": {
     "available": true,
-    "usage_percent": 69,
+    "usage_percent": 81,
     "reset_text": "Dec 11 at 12:59 PM JST",
     "additional_tokens_used_percent": 37,
     "additional_tokens_left": "13B tokens"
   },
   "codex": {
-    "available": true,
-    "plan_type": "plus",
-    "primary_used_percent": 0,
-    "primary_reset_text": "12/4 23:51",
-    "secondary_used_percent": 3,
-    "secondary_reset_text": "12/11 00:56",
-    "credits_balance": "0",
-    "reset_credits_available": 2
+    "available": false,
+    "plan_type": null,
+    "primary_used_percent": null,
+    "primary_reset_text": null,
+    "secondary_used_percent": null,
+    "secondary_reset_text": null,
+    "credits_balance": null,
+    "reset_credits_available": null
   },
   "claude_code": {
     "available": true,
     "plan_type": "pro",
     "five_hour_used_percent": 2.0,
-    "five_hour_reset_text": "12/4 21:59",
-    "seven_day_used_percent": 43.0,
-    "seven_day_reset_text": "12/6 11:59",
+    "five_hour_reset_text": "12/4 22:00",
+    "seven_day_used_percent": 44.0,
+    "seven_day_reset_text": "12/6 12:00",
     "code_percent_of_limit": 25,
     "extra_usage_enabled": false
   },
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/4 23:52",
+    "rolling_reset_text": "12/5 00:52",
     "weekly_used_percent": 1,
     "weekly_reset_text": "12/7 09:00",
     "monthly_used_percent": 0,
