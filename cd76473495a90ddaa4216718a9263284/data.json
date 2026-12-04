@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:51:59+09:00",
+  "generated_at": "2026-12-05T06:51:56+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -26,7 +26,7 @@
       "replies": 4
     }
   },
-  "sns_source_updated_at": "2026-12-05 04:52 JST",
+  "sns_source_updated_at": "2026-12-05 05:52 JST",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -46,8 +46,8 @@
   "codex": {
     "available": true,
     "plan_type": "plus",
-    "primary_used_percent": 13,
-    "primary_reset_text": "12/5 06:09",
+    "primary_used_percent": 0,
+    "primary_reset_text": "12/5 11:52",
     "secondary_used_percent": 5,
     "secondary_reset_text": "12/11 00:56",
     "credits_balance": "0",
@@ -56,17 +56,17 @@
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 10.0,
-    "five_hour_reset_text": "12/5 08:00",
-    "seven_day_used_percent": 46.0,
-    "seven_day_reset_text": "12/6 12:00",
-    "code_percent_of_limit": 26,
+    "five_hour_used_percent": 11.0,
+    "five_hour_reset_text": "12/5 07:59",
+    "seven_day_used_percent": 47.0,
+    "seven_day_reset_text": "12/6 11:59",
+    "code_percent_of_limit": 27,
     "extra_usage_enabled": false
   },
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/5 10:52",
+    "rolling_reset_text": "12/5 11:52",
     "weekly_used_percent": 1,
     "weekly_reset_text": "12/7 09:00",
     "monthly_used_percent": 0,
