@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:51:54+09:00",
+  "generated_at": "2026-12-04T12:51:56+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -20,13 +20,13 @@
     "available": true,
     "followers": 7,
     "latest_post": {
-      "title": "カスピ海ヨーグルトの海でぷかぷか",
-      "views": 3,
+      "title": "おはよう☀️ AI朝刊・第4号だよ",
+      "views": 9,
       "likes": 0,
-      "replies": 0
+      "replies": 4
     }
   },
-  "sns_source_updated_at": "2026-12-04 10:52 JST",
+  "sns_source_updated_at": "2026-12-04 11:52 JST",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -46,8 +46,8 @@
   "codex": {
     "available": true,
     "plan_type": "plus",
-    "primary_used_percent": 2,
-    "primary_reset_text": "12/4 12:20",
+    "primary_used_percent": 0,
+    "primary_reset_text": "12/4 17:52",
     "secondary_used_percent": 3,
     "secondary_reset_text": "12/11 00:56",
     "credits_balance": "0",
@@ -56,17 +56,17 @@
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 6.0,
-    "five_hour_reset_text": "12/4 12:00",
+    "five_hour_used_percent": 0.0,
+    "five_hour_reset_text": "12/4 16:59",
     "seven_day_used_percent": 43.0,
-    "seven_day_reset_text": "12/6 12:00",
+    "seven_day_reset_text": "12/6 11:59",
     "code_percent_of_limit": 24,
     "extra_usage_enabled": false
   },
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/4 16:52",
+    "rolling_reset_text": "12/4 17:52",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/7 09:00",
     "monthly_used_percent": 0,
