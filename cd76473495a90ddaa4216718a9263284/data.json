@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:51:55+09:00",
+  "generated_at": "2026-12-07T15:58:25+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -26,7 +26,7 @@
       "replies": 5
     }
   },
-  "sns_source_updated_at": "2026-12-07 14:52 JST（14時台のため配信あり）",
+  "sns_source_updated_at": "2026-12-07 15:52 JST（15時台のため配信あり）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -47,7 +47,7 @@
     "available": true,
     "plan_type": "plus",
     "primary_used_percent": 0,
-    "primary_reset_text": "12/7 20:52",
+    "primary_reset_text": "12/7 20:58",
     "secondary_used_percent": 22,
     "secondary_reset_text": "12/11 00:56",
     "credits_balance": "0",
@@ -57,19 +57,68 @@
     "available": true,
     "plan_type": "pro",
     "five_hour_used_percent": 6.0,
-    "five_hour_reset_text": "12/7 19:59",
+    "five_hour_reset_text": "12/7 20:00",
     "seven_day_used_percent": 9.0,
-    "seven_day_reset_text": "12/13 11:59",
+    "seven_day_reset_text": "12/13 12:00",
     "code_percent_of_limit": 6,
     "extra_usage_enabled": false
   },
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/7 20:52",
+    "rolling_reset_text": "12/7 20:58",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/14 09:00",
     "monthly_used_percent": 0,
     "monthly_reset_text": "12/30 21:35"
+  },
+  "tickets": [
+    {
+      "count": 2,
+      "count_source": "live_api_rate_limit_reset_credits.available_count",
+      "expires_at": null,
+      "id": "codex_reset",
+      "name": "リセット権（使用量リセットチケット）",
+      "note": "APIに期限フィールドなし。2026-12-07 15:57時点で残2枚。期限が分かったらここに入れる。",
+      "service": "Codex / ChatGPT",
+      "days_left": null
+    },
+    {
+      "count": 0,
+      "count_source": "live_api_download_credits_remaining",
+      "expires_at": null,
+      "id": "suno_dl_renewal",
+      "name": "DLクレジット回復（プラン更新）",
+      "note": "チケットではなく更新で回復。DL残0のためBGM12件は12/15以降に再開可。",
+      "recovers_on": "2026-12-15",
+      "service": "Suno",
+      "days_left": null
+    }
+  ],
+  "other_ai": {
+    "gemini": {
+      "label": "Gemini / Google AI Pro",
+      "available": false,
+      "status": "取得不可・Macで再サインイン要",
+      "note": "公式の使用量APIなし。Mac ~/.gemini トークン失効で401。Antigravityも同じ枠。"
+    },
+    "chatgpt": {
+      "label": "ChatGPT",
+      "available": true,
+      "status": "CodexとPlus枠を共有",
+      "note": "12/1からCodex・ChatGPTは合算メーター。上のCodex行がそのままChatGPTの枠。"
+    },
+    "claude_web": {
+      "label": "Claude Web",
+      "available": true,
+      "status": "Claude CodeとPro枠を共有",
+      "note": "上のClaude Code行がPro枠。週間使用のうちCode分は同行の内訳に出る。"
+    },
+    "grok": {
+      "label": "Grok / X",
+      "available": false,
+      "status": "残高切れ・使用量APIなし",
+      "note": "X検索用のVM Grokレーンはあるが、残高枯渇で本人判断待ちのまま。"
+    }
   }
 }
