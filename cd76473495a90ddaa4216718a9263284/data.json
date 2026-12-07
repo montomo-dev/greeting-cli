@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:07:36+09:00",
+  "generated_at": "2026-12-08T05:51:55+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -44,14 +44,14 @@
     "additional_tokens_left": "11B tokens"
   },
   "codex": {
-    "available": true,
-    "plan_type": "plus",
-    "primary_used_percent": 39,
-    "primary_reset_text": "12/8 05:34",
-    "secondary_used_percent": 28,
-    "secondary_reset_text": "12/11 00:56",
-    "credits_balance": "0",
-    "reset_credits_available": 2
+    "available": false,
+    "plan_type": null,
+    "primary_used_percent": null,
+    "primary_reset_text": null,
+    "secondary_used_percent": null,
+    "secondary_reset_text": null,
+    "credits_balance": null,
+    "reset_credits_available": null
   },
   "claude_code": {
     "available": true,
@@ -66,7 +66,7 @@
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/8 10:07",
+    "rolling_reset_text": "12/8 10:52",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/14 09:00",
     "monthly_used_percent": 0,
