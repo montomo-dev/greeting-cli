@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:51:54+09:00",
+  "generated_at": "2026-12-09T05:32:05+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -21,12 +21,12 @@
     "followers": 8,
     "latest_post": {
       "title": "今朝のAIニュース、5件まとめました📰",
-      "views": 23,
+      "views": 25,
       "likes": 1,
       "replies": 7
     }
   },
-  "sns_source_updated_at": "2026-12-08 21:52 JST",
+  "sns_source_updated_at": "2026-12-09 04:52 JST",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -46,9 +46,9 @@
   "codex": {
     "available": true,
     "plan_type": "plus",
-    "primary_used_percent": 1,
-    "primary_reset_text": "12/9 03:32",
-    "secondary_used_percent": 31,
+    "primary_used_percent": 0,
+    "primary_reset_text": "12/9 10:32",
+    "secondary_used_percent": 36,
     "secondary_reset_text": "12/11 00:56",
     "credits_balance": "0",
     "reset_credits_available": 2
@@ -56,17 +56,17 @@
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 2.0,
-    "five_hour_reset_text": "12/9 02:00",
-    "seven_day_used_percent": 17.0,
-    "seven_day_reset_text": "12/13 12:00",
+    "five_hour_used_percent": 15.0,
+    "five_hour_reset_text": "12/9 06:59",
+    "seven_day_used_percent": 19.0,
+    "seven_day_reset_text": "12/13 11:59",
     "code_percent_of_limit": 10,
     "extra_usage_enabled": false
   },
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/9 03:53",
+    "rolling_reset_text": "12/9 10:32",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/14 09:00",
     "monthly_used_percent": 0,
@@ -81,7 +81,7 @@
       "name": "リセット権（使用量リセットチケット）",
       "note": "2026-11-23 12:42の画面確認（ChatGPT 設定→使用量）で3枚を確認：期限12/1 05:42／12/2 06:21／12/13 07:15。12/1・12/2分は期限切れ済みのはずだが、2026-12-07 15:58時点のAPI残数は2枚のまま。12/13分が1枚残っているのは確実寄りで、もう1枚は11/23以降の新規付与の可能性あり（その期限は未確認）。expires_atは「最も早く切れる分＝12/13」として入れてあり、見張りは12/10（3日前）と12/12（1日前）に通知する。もう1枚の期限が分かったら別途記録すること。",
       "service": "Codex / ChatGPT",
-      "days_left": 5
+      "days_left": 4
     },
     {
       "count": 0,
