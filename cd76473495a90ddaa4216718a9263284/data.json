@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:51:55+09:00",
+  "generated_at": "2026-12-08T09:51:56+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -21,12 +21,12 @@
     "followers": 7,
     "latest_post": {
       "title": "今朝のAIニュース、5件まとめました📰",
-      "views": 14,
+      "views": 16,
       "likes": 0,
       "replies": 6
     }
   },
-  "sns_source_updated_at": "2026-12-08 07:52 JST（7時台のため配信なし）",
+  "sns_source_updated_at": "2026-12-08 08:52 JST（8時台のため配信なし）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -44,19 +44,19 @@
     "additional_tokens_left": "11B tokens"
   },
   "codex": {
-    "available": true,
-    "plan_type": "plus",
-    "primary_used_percent": 1,
-    "primary_reset_text": "12/8 12:23",
-    "secondary_used_percent": 28,
-    "secondary_reset_text": "12/11 00:56",
-    "credits_balance": "0",
-    "reset_credits_available": 2
+    "available": false,
+    "plan_type": null,
+    "primary_used_percent": null,
+    "primary_reset_text": null,
+    "secondary_used_percent": null,
+    "secondary_reset_text": null,
+    "credits_balance": null,
+    "reset_credits_available": null
   },
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 15.0,
+    "five_hour_used_percent": 18.0,
     "five_hour_reset_text": "12/8 11:00",
     "seven_day_used_percent": 14.0,
     "seven_day_reset_text": "12/13 12:00",
@@ -64,13 +64,13 @@
     "extra_usage_enabled": false
   },
   "opencode_go": {
-    "available": true,
-    "rolling_used_percent": 0,
-    "rolling_reset_text": "12/8 13:52",
-    "weekly_used_percent": 0,
-    "weekly_reset_text": "12/14 09:00",
-    "monthly_used_percent": 0,
-    "monthly_reset_text": "12/30 21:35"
+    "available": false,
+    "rolling_used_percent": null,
+    "rolling_reset_text": null,
+    "weekly_used_percent": null,
+    "weekly_reset_text": null,
+    "monthly_used_percent": null,
+    "monthly_reset_text": null
   },
   "tickets": [
     {
