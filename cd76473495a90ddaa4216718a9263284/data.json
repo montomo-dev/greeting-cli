@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T06:03:02+09:00",
+  "generated_at": "2026-12-09T06:03:44+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -56,7 +56,7 @@
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 19.0,
+    "five_hour_used_percent": 20.0,
     "five_hour_reset_text": "12/9 07:00",
     "seven_day_used_percent": 20.0,
     "seven_day_reset_text": "12/13 12:00",
