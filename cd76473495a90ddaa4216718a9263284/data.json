@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:57:23+09:00",
+  "generated_at": "2026-12-08T12:51:55+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -46,8 +46,8 @@
   "codex": {
     "available": true,
     "plan_type": "plus",
-    "primary_used_percent": 4,
-    "primary_reset_text": "12/8 12:23",
+    "primary_used_percent": 0,
+    "primary_reset_text": "12/8 17:51",
     "secondary_used_percent": 29,
     "secondary_reset_text": "12/11 00:56",
     "credits_balance": "0",
@@ -56,7 +56,7 @@
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 5.0,
+    "five_hour_used_percent": 6.0,
     "five_hour_reset_text": "12/8 15:59",
     "seven_day_used_percent": 15.0,
     "seven_day_reset_text": "12/13 11:59",
