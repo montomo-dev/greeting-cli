@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:51:59+09:00",
+  "generated_at": "2026-12-10T07:12:39+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -20,13 +20,13 @@
     "available": true,
     "followers": 8,
     "latest_post": {
-      "title": "🗞️ AI朝刊・12月9日",
-      "views": 10,
-      "likes": 1,
+      "title": "12月10日 AI朝刊・第10号",
+      "views": 41,
+      "likes": 0,
       "replies": 5
     }
   },
-  "sns_source_updated_at": "2026-12-10 05:52 JST（05:52実行、配信時間帯外のため報告なし・状態ファイル更新のみ）",
+  "sns_source_updated_at": "2026-12-10 06:52 JST（06:52実行、配信時間帯外のため報告なし・状態ファイル更新のみ）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -47,7 +47,7 @@
     "available": true,
     "plan_type": "plus",
     "primary_used_percent": 0,
-    "primary_reset_text": "12/10 11:52",
+    "primary_reset_text": "12/10 12:12",
     "secondary_used_percent": 43,
     "secondary_reset_text": "12/11 00:56",
     "credits_balance": "0",
@@ -66,7 +66,7 @@
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/10 11:52",
+    "rolling_reset_text": "12/10 12:12",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/14 09:00",
     "monthly_used_percent": 0,
