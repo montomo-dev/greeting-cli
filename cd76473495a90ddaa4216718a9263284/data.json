@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:51:55+09:00",
+  "generated_at": "2026-12-09T13:51:55+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -26,7 +26,7 @@
       "replies": 5
     }
   },
-  "sns_source_updated_at": "2026-12-09 11:52 JST（11:52実行、配信時間帯内のためSNSチャットへ送信済み）",
+  "sns_source_updated_at": "2026-12-09 12:52 JST（12:52実行、配信時間帯内のためSNSチャットへ送信済み）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -47,7 +47,7 @@
     "available": true,
     "plan_type": "plus",
     "primary_used_percent": 0,
-    "primary_reset_text": "12/9 17:51",
+    "primary_reset_text": "12/9 18:51",
     "secondary_used_percent": 38,
     "secondary_reset_text": "12/11 00:56",
     "credits_balance": "0",
@@ -56,7 +56,7 @@
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 0.0,
+    "five_hour_used_percent": 1.0,
     "five_hour_reset_text": "12/9 16:59",
     "seven_day_used_percent": 21.0,
     "seven_day_reset_text": "12/13 11:59",
@@ -66,7 +66,7 @@
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/9 17:52",
+    "rolling_reset_text": "12/9 18:52",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/14 09:00",
     "monthly_used_percent": 0,
