@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:51:57+09:00",
+  "generated_at": "2026-12-10T05:51:56+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -26,7 +26,7 @@
       "replies": 5
     }
   },
-  "sns_source_updated_at": "2026-12-09 20:52 JST（20:52実行、配信時間帯内のため報告文を最終結果として返却）",
+  "sns_source_updated_at": "2026-12-10 04:52 JST（04:52実行、配信時間帯外のため報告なし・状態ファイル更新のみ）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -46,9 +46,9 @@
   "codex": {
     "available": true,
     "plan_type": "plus",
-    "primary_used_percent": 0,
-    "primary_reset_text": "12/10 02:51",
-    "secondary_used_percent": 38,
+    "primary_used_percent": 28,
+    "primary_reset_text": "12/10 05:52",
+    "secondary_used_percent": 43,
     "secondary_reset_text": "12/11 00:56",
     "credits_balance": "0",
     "reset_credits_available": 2
@@ -56,17 +56,17 @@
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 10.0,
-    "five_hour_reset_text": "12/9 21:59",
-    "seven_day_used_percent": 23.0,
-    "seven_day_reset_text": "12/13 11:59",
+    "five_hour_used_percent": 11.0,
+    "five_hour_reset_text": "12/10 08:00",
+    "seven_day_used_percent": 25.0,
+    "seven_day_reset_text": "12/13 12:00",
     "code_percent_of_limit": 13,
     "extra_usage_enabled": false
   },
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/10 02:52",
+    "rolling_reset_text": "12/10 10:52",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/14 09:00",
     "monthly_used_percent": 0,
@@ -81,7 +81,7 @@
       "name": "リセット権（使用量リセットチケット）",
       "note": "2026-11-23 12:42の画面確認（ChatGPT 設定→使用量）で3枚を確認：期限12/1 05:42／12/2 06:21／12/13 07:15。12/1・12/2分は期限切れ済みのはずだが、2026-12-07 15:58時点のAPI残数は2枚のまま。12/13分が1枚残っているのは確実寄りで、もう1枚は11/23以降の新規付与の可能性あり（その期限は未確認）。expires_atは「最も早く切れる分＝12/13」として入れてあり、見張りは12/10（3日前）と12/12（1日前）に通知する。もう1枚の期限が分かったら別途記録すること。",
       "service": "Codex / ChatGPT",
-      "days_left": 4
+      "days_left": 3
     },
     {
       "count": 0,
