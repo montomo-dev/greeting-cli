@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:51:55+09:00",
+  "generated_at": "2026-12-11T07:51:56+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -18,15 +18,15 @@
   "threads": {
     "account": "@ramune__study",
     "available": true,
-    "followers": 8,
+    "followers": 9,
     "latest_post": {
-      "title": "12月10日 AI朝刊・第10号",
-      "views": 62,
+      "title": "12月11日 AI朝刊・第11号",
+      "views": 84,
       "likes": 0,
       "replies": 5
     }
   },
-  "sns_source_updated_at": "2026-12-11 05:52 JST（05:52実行、配信時間帯外のため報告なし）",
+  "sns_source_updated_at": "2026-12-11 06:52 JST（06:52実行、配信時間帯外のため報告なし）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -47,7 +47,7 @@
     "available": true,
     "plan_type": "plus",
     "primary_used_percent": 0,
-    "primary_reset_text": "12/11 11:51",
+    "primary_reset_text": "12/11 12:51",
     "secondary_used_percent": 3,
     "secondary_reset_text": "12/18 01:14",
     "credits_balance": "0",
@@ -56,17 +56,17 @@
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 23.0,
-    "five_hour_reset_text": "12/11 08:59",
+    "five_hour_used_percent": 24.0,
+    "five_hour_reset_text": "12/11 09:00",
     "seven_day_used_percent": 33.0,
-    "seven_day_reset_text": "12/13 11:59",
+    "seven_day_reset_text": "12/13 12:00",
     "code_percent_of_limit": 16,
     "extra_usage_enabled": false
   },
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/11 11:52",
+    "rolling_reset_text": "12/11 12:52",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/14 09:00",
     "monthly_used_percent": 0,
