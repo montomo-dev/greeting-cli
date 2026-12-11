@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T17:51:57+09:00",
+  "generated_at": "2026-12-11T18:51:55+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
     "followers": 9,
-    "views_7d": 2,
-    "accounts_reached": 1,
+    "views_7d": 0,
+    "accounts_reached": 0,
     "interactions": 0,
     "profile_visits": 2,
     "latest_post": {
@@ -26,7 +26,7 @@
       "replies": 5
     }
   },
-  "sns_source_updated_at": "2026-12-11 16:52 JST（16:52実行）",
+  "sns_source_updated_at": "2026-12-11 17:52 JST（17:52実行）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -38,7 +38,7 @@
   },
   "Muse": {
     "available": true,
-    "usage_percent": 93,
+    "usage_percent": 100,
     "reset_text": "Dec 18 at 12:59 PM JST",
     "additional_tokens_used_percent": 49,
     "additional_tokens_left": "10B tokens"
@@ -47,7 +47,7 @@
     "available": true,
     "plan_type": "plus",
     "primary_used_percent": 0,
-    "primary_reset_text": "12/11 22:51",
+    "primary_reset_text": "12/11 23:51",
     "secondary_used_percent": 3,
     "secondary_reset_text": "12/18 01:14",
     "credits_balance": "0",
@@ -56,21 +56,21 @@
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 25.0,
-    "five_hour_reset_text": "12/11 19:00",
+    "five_hour_used_percent": 26.0,
+    "five_hour_reset_text": "12/11 18:59",
     "seven_day_used_percent": 36.0,
-    "seven_day_reset_text": "12/13 12:00",
+    "seven_day_reset_text": "12/13 11:59",
     "code_percent_of_limit": 19,
     "extra_usage_enabled": false
   },
   "opencode_go": {
-    "available": false,
-    "rolling_used_percent": null,
-    "rolling_reset_text": null,
-    "weekly_used_percent": null,
-    "weekly_reset_text": null,
-    "monthly_used_percent": null,
-    "monthly_reset_text": null
+    "available": true,
+    "rolling_used_percent": 0,
+    "rolling_reset_text": "12/11 23:52",
+    "weekly_used_percent": 0,
+    "weekly_reset_text": "12/14 09:00",
+    "monthly_used_percent": 0,
+    "monthly_reset_text": "12/30 21:35"
   },
   "tickets": [
     {
