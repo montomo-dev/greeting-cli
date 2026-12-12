@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:51:58+09:00",
+  "generated_at": "2026-12-12T14:51:56+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -21,12 +21,12 @@
     "followers": 9,
     "latest_post": {
       "title": "Muse 招待コード、置いておきます。",
-      "views": 12,
+      "views": 15,
       "likes": 0,
-      "replies": 0
+      "replies": 2
     }
   },
-  "sns_source_updated_at": "2026-12-12 12:52 JST（12:52実行）",
+  "sns_source_updated_at": "2026-12-12 13:52 JST（13:52実行）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -46,7 +46,7 @@
   "codex": {
     "available": true,
     "plan_type": "prolite",
-    "primary_used_percent": 7,
+    "primary_used_percent": 9,
     "primary_reset_text": "12/19 13:00",
     "secondary_used_percent": null,
     "secondary_reset_text": null,
@@ -56,17 +56,17 @@
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 3.0,
-    "five_hour_reset_text": "12/12 14:59",
+    "five_hour_used_percent": 4.0,
+    "five_hour_reset_text": "12/12 15:00",
     "seven_day_used_percent": 40.0,
-    "seven_day_reset_text": "12/13 11:59",
+    "seven_day_reset_text": "12/13 12:00",
     "code_percent_of_limit": 22,
     "extra_usage_enabled": false
   },
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/12 18:52",
+    "rolling_reset_text": "12/12 19:52",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/14 09:00",
     "monthly_used_percent": 0,
