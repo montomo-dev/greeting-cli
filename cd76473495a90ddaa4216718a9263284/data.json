@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:51:57+09:00",
+  "generated_at": "2026-12-12T17:51:54+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -21,12 +21,12 @@
     "followers": 9,
     "latest_post": {
       "title": "Muse 招待コード、置いておきます。",
-      "views": 24,
+      "views": 27,
       "likes": 0,
       "replies": 3
     }
   },
-  "sns_source_updated_at": "2026-12-12 15:52 JST（15:52実行）",
+  "sns_source_updated_at": "2026-12-12 16:52 JST（16:52実行）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -46,7 +46,7 @@
   "codex": {
     "available": true,
     "plan_type": "prolite",
-    "primary_used_percent": 11,
+    "primary_used_percent": 13,
     "primary_reset_text": "12/19 13:00",
     "secondary_used_percent": null,
     "secondary_reset_text": null,
