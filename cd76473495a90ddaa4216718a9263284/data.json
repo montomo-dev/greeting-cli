@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T22:51:54+09:00",
+  "generated_at": "2026-12-13T03:51:54+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
     "followers": 9,
-    "views_7d": 0,
-    "accounts_reached": 0,
-    "interactions": 0,
+    "views_7d": null,
+    "accounts_reached": null,
+    "interactions": null,
     "profile_visits": 1,
     "latest_post": {
       "title": "カスピ海ヨーグルトの海でぷかぷか",
@@ -21,17 +21,17 @@
     "followers": 9,
     "latest_post": {
       "title": "Muse 招待コード、置いておきます。",
-      "views": 29,
+      "views": 30,
       "likes": 0,
       "replies": 3
     }
   },
-  "sns_source_updated_at": "2026-12-12 21:52 JST（21:52実行）",
+  "sns_source_updated_at": "2026-12-13 02:52 JST（02:52実行）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
-    "credits_used": 400,
-    "credits_remaining": 2100,
+    "credits_used": 410,
+    "credits_remaining": 2090,
     "credits_limit": 2500,
     "download_credits_remaining": 0,
     "renews_on": "2026-12-15"
@@ -41,12 +41,12 @@
     "usage_percent": 100,
     "reset_text": "Dec 18 at 12:59 PM JST",
     "additional_tokens_used_percent": 48,
-    "additional_tokens_left": "12B tokens"
+    "additional_tokens_left": "11B tokens"
   },
   "codex": {
     "available": true,
     "plan_type": "prolite",
-    "primary_used_percent": 25,
+    "primary_used_percent": 37,
     "primary_reset_text": "12/19 13:00",
     "secondary_used_percent": null,
     "secondary_reset_text": null,
@@ -56,17 +56,17 @@
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 9.0,
-    "five_hour_reset_text": "12/13 00:59",
-    "seven_day_used_percent": 49.0,
-    "seven_day_reset_text": "12/13 11:59",
-    "code_percent_of_limit": 31,
+    "five_hour_used_percent": 13.0,
+    "five_hour_reset_text": "12/13 06:00",
+    "seven_day_used_percent": 55.0,
+    "seven_day_reset_text": "12/13 12:00",
+    "code_percent_of_limit": 37,
     "extra_usage_enabled": false
   },
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/13 03:53",
+    "rolling_reset_text": "12/13 08:52",
     "weekly_used_percent": 1,
     "weekly_reset_text": "12/14 09:00",
     "monthly_used_percent": 1,
@@ -81,7 +81,7 @@
       "name": "リセット権（使用量リセットチケット）",
       "note": "2026-11-23 12:42の画面確認（ChatGPT 設定→使用量）で3枚を確認：期限12/1 05:42／12/2 06:21／12/13 07:15。12/1・12/2分は期限切れ済みのはずだが、2026-12-07 15:58時点のAPI残数は2枚のまま。12/13分が1枚残っているのは確実寄りで、もう1枚は11/23以降の新規付与の可能性あり（その期限は未確認）。expires_atは「最も早く切れる分＝12/13」として入れてあり、見張りは12/10（3日前）と12/12（1日前）に通知する。もう1枚の期限が分かったら別途記録すること。",
       "service": "Codex / ChatGPT",
-      "days_left": 1
+      "days_left": 0
     },
     {
       "count": 0,
