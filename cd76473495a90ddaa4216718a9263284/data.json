@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:51:56+09:00",
+  "generated_at": "2026-12-13T14:51:55+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -21,12 +21,12 @@
     "followers": 9,
     "latest_post": {
       "title": "12月13日（日）のAIニュース5件",
-      "views": 102,
+      "views": 103,
       "likes": 0,
       "replies": 6
     }
   },
-  "sns_source_updated_at": "2026-12-13 12:52 JST（12:52実行）",
+  "sns_source_updated_at": "2026-12-13 13:52 JST（13:52実行）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -46,7 +46,7 @@
   "codex": {
     "available": true,
     "plan_type": "prolite",
-    "primary_used_percent": 47,
+    "primary_used_percent": 48,
     "primary_reset_text": "12/19 13:00",
     "secondary_used_percent": null,
     "secondary_reset_text": null,
@@ -57,16 +57,16 @@
     "available": true,
     "plan_type": "pro",
     "five_hour_used_percent": 2.0,
-    "five_hour_reset_text": "12/13 15:59",
+    "five_hour_reset_text": "12/13 16:00",
     "seven_day_used_percent": 0.0,
-    "seven_day_reset_text": "12/20 11:59",
+    "seven_day_reset_text": "12/20 12:00",
     "code_percent_of_limit": null,
     "extra_usage_enabled": false
   },
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/13 18:52",
+    "rolling_reset_text": "12/13 19:52",
     "weekly_used_percent": 1,
     "weekly_reset_text": "12/14 09:00",
     "monthly_used_percent": 1,
@@ -93,6 +93,16 @@
       "recovers_on": "2026-12-15",
       "service": "Suno",
       "days_left": null
+    },
+    {
+      "count": 1,
+      "count_source": "manual_screen_20261213",
+      "expires_at": "2026-12-26",
+      "id": "chatgpt_pro_full_reset",
+      "name": "完全リセット（利用上限のリセット）",
+      "note": "2026-12-13 14:15〜14:22のMac Chrome実測（chatgpt.com/settings/usage）。ChatGPT Pro 100（@panda1345）の利用上限のリセット：利用可能1回（履歴あり）。完全リセットの有効期限2026-12-26 14:38 JST。使わないと12/26 14:38で失効する。見張りは12/23（3日前）・12/25（1日前）・12/26（当日）に通知する。なお記録上のramune__study・無料／Plusとは別アカウントの可能性があり、本人確認待ち。",
+      "service": "ChatGPT Pro 100",
+      "days_left": 13
     }
   ],
   "other_ai": {
