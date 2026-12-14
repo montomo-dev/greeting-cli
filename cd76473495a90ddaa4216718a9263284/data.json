@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:52:04+09:00",
+  "generated_at": "2026-12-15T06:51:56+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -26,7 +26,7 @@
       "replies": 0
     }
   },
-  "sns_source_updated_at": "2026-12-15 04:51 JST（04:51実行、取得 04:52）",
+  "sns_source_updated_at": "2026-12-15 05:51 JST（05:51実行、取得 05:52）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -44,29 +44,29 @@
     "additional_tokens_left": "11B tokens"
   },
   "codex": {
-    "available": false,
-    "plan_type": null,
-    "primary_used_percent": null,
-    "primary_reset_text": null,
+    "available": true,
+    "plan_type": "prolite",
+    "primary_used_percent": 100,
+    "primary_reset_text": "12/21 14:53",
     "secondary_used_percent": null,
     "secondary_reset_text": null,
-    "credits_balance": null,
-    "reset_credits_available": null
+    "credits_balance": "0",
+    "reset_credits_available": 0
   },
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 14.0,
-    "five_hour_reset_text": "12/15 07:59",
-    "seven_day_used_percent": 19.0,
-    "seven_day_reset_text": "12/20 11:59",
+    "five_hour_used_percent": 25.0,
+    "five_hour_reset_text": "12/15 08:00",
+    "seven_day_used_percent": 21.0,
+    "seven_day_reset_text": "12/20 12:00",
     "code_percent_of_limit": 14,
     "extra_usage_enabled": false
   },
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/15 10:56",
+    "rolling_reset_text": "12/15 11:53",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/21 09:00",
     "monthly_used_percent": 1,
@@ -74,7 +74,7 @@
   },
   "tickets": [
     {
-      "count": 2,
+      "count": 0,
       "count_source": "live_api_rate_limit_reset_credits.available_count",
       "expires_at": "2026-12-13",
       "id": "codex_reset",
