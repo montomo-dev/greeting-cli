@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:53:23+09:00",
+  "generated_at": "2026-12-14T16:51:57+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -7,12 +7,12 @@
     "views_7d": null,
     "accounts_reached": null,
     "interactions": null,
-    "profile_visits": 0,
+    "profile_visits": null,
     "latest_post": {
       "title": "モグバレ！",
       "likes": 0,
       "comments": 0,
-      "views": 0
+      "views": null
     }
   },
   "threads": {
@@ -21,17 +21,17 @@
     "followers": 9,
     "latest_post": {
       "title": "授業中に先生にバレずに弁当を食べきるゲーム『モグバレ！』を作りました",
-      "views": 4,
+      "views": null,
       "likes": 0,
       "replies": 0
     }
   },
-  "sns_source_updated_at": "2026-12-14 11:51 JST（11:51実行、取得 11:52）",
+  "sns_source_updated_at": "2026-12-14 14:51 JST（14:51実行、取得 14:52）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
-    "credits_used": 500,
-    "credits_remaining": 2000,
+    "credits_used": 670,
+    "credits_remaining": 1830,
     "credits_limit": 2500,
     "download_credits_remaining": 0,
     "renews_on": "2026-12-15"
@@ -46,17 +46,17 @@
   "codex": {
     "available": true,
     "plan_type": "prolite",
-    "primary_used_percent": 97,
-    "primary_reset_text": "12/19 13:00",
+    "primary_used_percent": 26,
+    "primary_reset_text": "12/21 14:53",
     "secondary_used_percent": null,
     "secondary_reset_text": null,
     "credits_balance": "0",
-    "reset_credits_available": 1
+    "reset_credits_available": 0
   },
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 1.0,
+    "five_hour_used_percent": 3.0,
     "five_hour_reset_text": "12/14 16:59",
     "seven_day_used_percent": 13.0,
     "seven_day_reset_text": "12/20 11:59",
@@ -65,8 +65,8 @@
   },
   "opencode_go": {
     "available": true,
-    "rolling_used_percent": 1,
-    "rolling_reset_text": "12/14 15:22",
+    "rolling_used_percent": 0,
+    "rolling_reset_text": "12/14 21:52",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/21 09:00",
     "monthly_used_percent": 1,
@@ -74,7 +74,7 @@
   },
   "tickets": [
     {
-      "count": 1,
+      "count": 0,
       "count_source": "live_api_rate_limit_reset_credits.available_count",
       "expires_at": "2026-12-13",
       "id": "codex_reset",
