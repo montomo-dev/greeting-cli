@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:52:02+09:00",
+  "generated_at": "2026-12-16T05:52:00+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -26,13 +26,13 @@
       "replies": 1
     }
   },
-  "sns_source_updated_at": "2026-12-15 21:51 JST（21:51実行、取得 21:52）",
+  "sns_source_updated_at": "2026-12-16 04:51 JST（04:51実行）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
     "credits_used": 0,
-    "credits_remaining": 2500,
-    "credits_limit": 2500,
+    "credits_remaining": 1000,
+    "credits_limit": 50,
     "download_credits_remaining": 19,
     "renews_on": "2027-01-15"
   },
@@ -46,7 +46,7 @@
   "codex": {
     "available": true,
     "plan_type": "prolite",
-    "primary_used_percent": 11,
+    "primary_used_percent": 13,
     "primary_reset_text": "12/22 08:05",
     "secondary_used_percent": null,
     "secondary_reset_text": null,
@@ -57,16 +57,16 @@
     "available": true,
     "plan_type": "pro",
     "five_hour_used_percent": 11.0,
-    "five_hour_reset_text": "12/15 22:59",
-    "seven_day_used_percent": 23.0,
+    "five_hour_reset_text": "12/16 08:59",
+    "seven_day_used_percent": 27.0,
     "seven_day_reset_text": "12/20 11:59",
-    "code_percent_of_limit": 16,
+    "code_percent_of_limit": 19,
     "extra_usage_enabled": false
   },
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/16 03:52",
+    "rolling_reset_text": "12/16 10:52",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/21 09:00",
     "monthly_used_percent": 1,
@@ -81,7 +81,7 @@
       "name": "リセット権（使用量リセットチケット）",
       "note": "2026-11-23 12:42の画面確認（ChatGPT 設定→使用量）で3枚を確認：期限12/1 05:42／12/2 06:21／12/13 07:15。12/1・12/2分は期限切れ済みのはずだが、2026-12-07 15:58時点のAPI残数は2枚のまま。12/13分が1枚残っているのは確実寄りで、もう1枚は11/23以降の新規付与の可能性あり（その期限は未確認）。expires_atは「最も早く切れる分＝12/13」として入れてあり、見張りは12/10（3日前）と12/12（1日前）に通知する。もう1枚の期限が分かったら別途記録すること。",
       "service": "Codex / ChatGPT",
-      "days_left": -2
+      "days_left": -3
     },
     {
       "count": 0,
@@ -102,7 +102,7 @@
       "name": "完全リセット（利用上限のリセット）",
       "note": "2026-12-13 14:15〜14:22のMac Chrome実測（chatgpt.com/settings/usage）。ChatGPT Pro 100（@panda1345）の利用上限のリセット：利用可能1回（履歴あり）。完全リセットの有効期限2026-12-26 14:38 JST。使わないと12/26 14:38で失効する。見張りは12/23（3日前）・12/25（1日前）・12/26（当日）に通知する。なお記録上のramune__study・無料／Plusとは別アカウントの可能性があり、本人確認待ち。",
       "service": "ChatGPT Pro 100",
-      "days_left": 11
+      "days_left": 10
     }
   ],
   "other_ai": {
