@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:52:04+09:00",
+  "generated_at": "2026-12-15T14:52:02+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -21,17 +21,17 @@
     "followers": 9,
     "latest_post": {
       "title": "湖の水をぜんぶ抜くゲーム",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "replies": 0
     }
   },
-  "sns_source_updated_at": "2026-12-15 12:51 JST（12:51実行、取得 12:52）",
+  "sns_source_updated_at": "2026-12-15 13:51 JST（13:51実行、取得 13:52）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
-    "credits_used": 670,
-    "credits_remaining": 1830,
+    "credits_used": 680,
+    "credits_remaining": 1820,
     "credits_limit": 2500,
     "download_credits_remaining": 0,
     "renews_on": "2026-12-15"
@@ -46,7 +46,7 @@
   "codex": {
     "available": true,
     "plan_type": "prolite",
-    "primary_used_percent": 2,
+    "primary_used_percent": 4,
     "primary_reset_text": "12/22 08:05",
     "secondary_used_percent": null,
     "secondary_reset_text": null,
@@ -56,17 +56,17 @@
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 1.0,
-    "five_hour_reset_text": "12/15 18:00",
+    "five_hour_used_percent": 2.0,
+    "five_hour_reset_text": "12/15 17:59",
     "seven_day_used_percent": 22.0,
-    "seven_day_reset_text": "12/20 12:00",
+    "seven_day_reset_text": "12/20 11:59",
     "code_percent_of_limit": 15,
     "extra_usage_enabled": false
   },
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/15 18:52",
+    "rolling_reset_text": "12/15 19:52",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/21 09:00",
     "monthly_used_percent": 1,
