@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:52:28+09:00",
+  "generated_at": "2026-12-16T07:51:55+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -20,13 +20,13 @@
     "available": true,
     "followers": 9,
     "latest_post": {
-      "title": "年末の大掃除、現実ではまだ何もしてないのに、ゲームの中の換気扇だけピカピカになりました",
+      "title": "AI朝刊 2026年12月16日",
       "views": 6,
       "likes": 0,
-      "replies": 1
+      "replies": 5
     }
   },
-  "sns_source_updated_at": "2026-12-16 05:51 JST（05:51実行）",
+  "sns_source_updated_at": "2026-12-16 06:51 JST（06:51実行）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -41,12 +41,12 @@
     "usage_percent": 100,
     "reset_text": "Dec 18 at 12:59 PM JST",
     "additional_tokens_used_percent": 52,
-    "additional_tokens_left": "11B tokens"
+    "additional_tokens_left": "10B tokens"
   },
   "codex": {
     "available": true,
     "plan_type": "prolite",
-    "primary_used_percent": 14,
+    "primary_used_percent": 15,
     "primary_reset_text": "12/22 08:05",
     "secondary_used_percent": null,
     "secondary_reset_text": null,
@@ -54,19 +54,19 @@
     "reset_credits_available": 0
   },
   "claude_code": {
-    "available": false,
-    "plan_type": null,
-    "five_hour_used_percent": null,
-    "five_hour_reset_text": null,
-    "seven_day_used_percent": null,
-    "seven_day_reset_text": null,
-    "code_percent_of_limit": null,
-    "extra_usage_enabled": null
+    "available": true,
+    "plan_type": "pro",
+    "five_hour_used_percent": 27.0,
+    "five_hour_reset_text": "12/16 09:00",
+    "seven_day_used_percent": 30.0,
+    "seven_day_reset_text": "12/20 12:00",
+    "code_percent_of_limit": 19,
+    "extra_usage_enabled": false
   },
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/16 11:52",
+    "rolling_reset_text": "12/16 12:52",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/21 09:00",
     "monthly_used_percent": 1,
