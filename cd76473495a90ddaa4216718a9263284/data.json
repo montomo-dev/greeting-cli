@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:52:02+09:00",
+  "generated_at": "2026-12-15T15:52:05+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -26,7 +26,7 @@
       "replies": 0
     }
   },
-  "sns_source_updated_at": "2026-12-15 13:51 JST（13:51実行、取得 13:52）",
+  "sns_source_updated_at": "2026-12-15 14:51 JST（14:51実行、取得 14:52）",
   "suno": {
     "available": true,
     "plan": "Pro Plan",
@@ -46,7 +46,7 @@
   "codex": {
     "available": true,
     "plan_type": "prolite",
-    "primary_used_percent": 4,
+    "primary_used_percent": 7,
     "primary_reset_text": "12/22 08:05",
     "secondary_used_percent": null,
     "secondary_reset_text": null,
@@ -56,7 +56,7 @@
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 2.0,
+    "five_hour_used_percent": 3.0,
     "five_hour_reset_text": "12/15 17:59",
     "seven_day_used_percent": 22.0,
     "seven_day_reset_text": "12/20 11:59",
@@ -66,7 +66,7 @@
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/15 19:52",
+    "rolling_reset_text": "12/15 19:57",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/21 09:00",
     "monthly_used_percent": 1,
