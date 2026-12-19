@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:52:15+09:00",
+  "generated_at": "2026-12-19T16:52:03+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -65,11 +65,11 @@
   },
   "opencode_go": {
     "available": true,
-    "rolling_used_percent": 11,
+    "rolling_used_percent": 15,
     "rolling_reset_text": "12/19 19:07",
-    "weekly_used_percent": 81,
+    "weekly_used_percent": 83,
     "weekly_reset_text": "12/21 09:00",
-    "monthly_used_percent": 42,
+    "monthly_used_percent": 43,
     "monthly_reset_text": "12/30 21:35"
   },
   "tickets": [
