@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:28:01+09:00",
+  "generated_at": "2026-12-19T13:52:00+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -44,14 +44,14 @@
     "additional_tokens_left": null
   },
   "codex": {
-    "available": false,
-    "plan_type": null,
-    "primary_used_percent": null,
-    "primary_reset_text": null,
+    "available": true,
+    "plan_type": "prolite",
+    "primary_used_percent": 100,
+    "primary_reset_text": "12/22 08:05",
     "secondary_used_percent": null,
     "secondary_reset_text": null,
-    "credits_balance": null,
-    "reset_credits_available": null
+    "credits_balance": "0",
+    "reset_credits_available": 0
   },
   "claude_code": {
     "available": true,
@@ -65,8 +65,8 @@
   },
   "opencode_go": {
     "available": true,
-    "rolling_used_percent": 9,
-    "rolling_reset_text": "12/19 13:49",
+    "rolling_used_percent": 0,
+    "rolling_reset_text": "12/19 18:52",
     "weekly_used_percent": 77,
     "weekly_reset_text": "12/21 09:00",
     "monthly_used_percent": 39,
@@ -74,7 +74,7 @@
   },
   "tickets": [
     {
-      "count": 2,
+      "count": 0,
       "count_source": "live_api_rate_limit_reset_credits.available_count",
       "expires_at": "2026-12-13",
       "id": "codex_reset",
