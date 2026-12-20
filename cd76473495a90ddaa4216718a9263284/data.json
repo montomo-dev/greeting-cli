@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:52:03+09:00",
+  "generated_at": "2026-12-20T16:52:02+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -46,7 +46,7 @@
   "codex": {
     "available": true,
     "plan_type": "prolite",
-    "primary_used_percent": 21,
+    "primary_used_percent": 23,
     "primary_reset_text": "12/27 08:14",
     "secondary_used_percent": null,
     "secondary_reset_text": null,
@@ -56,7 +56,7 @@
   "claude_code": {
     "available": true,
     "plan_type": "pro",
-    "five_hour_used_percent": 3.0,
+    "five_hour_used_percent": 4.0,
     "five_hour_reset_text": "12/20 17:00",
     "seven_day_used_percent": 0.0,
     "seven_day_reset_text": "12/27 12:00",
