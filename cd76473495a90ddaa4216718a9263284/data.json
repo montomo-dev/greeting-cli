@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:52:02+09:00",
+  "generated_at": "2026-12-21T15:52:00+09:00",
   "instagram": {
     "account": "@ramune__adhd",
     "available": true,
@@ -31,7 +31,7 @@
     "available": true,
     "plan": "Pro Plan",
     "credits_used": 0,
-    "credits_remaining": 1000,
+    "credits_remaining": 990,
     "credits_limit": 50,
     "download_credits_remaining": 19,
     "renews_on": "2027-01-15"
@@ -46,7 +46,7 @@
   "codex": {
     "available": true,
     "plan_type": "prolite",
-    "primary_used_percent": 82,
+    "primary_used_percent": 85,
     "primary_reset_text": "12/27 08:14",
     "secondary_used_percent": null,
     "secondary_reset_text": null,
@@ -66,7 +66,7 @@
   "opencode_go": {
     "available": true,
     "rolling_used_percent": 0,
-    "rolling_reset_text": "12/21 19:53",
+    "rolling_reset_text": "12/21 20:52",
     "weekly_used_percent": 0,
     "weekly_reset_text": "12/28 09:00",
     "monthly_used_percent": 47,
